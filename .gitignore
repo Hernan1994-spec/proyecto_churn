@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.pkl
+online_retail_II.csv

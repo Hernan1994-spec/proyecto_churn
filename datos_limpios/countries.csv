@@ -1,0 +1,36 @@
+country_id,country,phone_code
+1,Australia,+61
+2,Austria,+43
+3,Bahrain,+973
+4,Belgium,+32
+5,Canada,+1
+6,Channel Islands,+44
+7,Cyprus,+357
+8,Czech Republic,+420
+9,Denmark,+45
+10,EIRE,+353
+11,European Community,+00
+12,Finland,+358
+13,France,+33
+14,Germany,+49
+15,Greece,+30
+16,Iceland,+354
+17,Israel,+972
+18,Italy,+39
+19,Japan,+81
+20,Lithuania,+370
+21,Malta,+356
+22,Netherlands,+31
+23,Norway,+47
+24,Poland,+48
+25,Portugal,+351
+26,RSA,+27
+27,Singapore,+65
+28,Spain,+34
+29,Sweden,+46
+30,Switzerland,+41
+31,Thailand,+66
+32,USA,+1
+33,United Arab Emirates,+971
+34,United Kingdom,+44
+35,Unspecified,+00
